@@ -15,7 +15,7 @@
 
 **Frontend**
 - HTML5, CSS3, JavaScript
-- React.js, TypeScript (Basics)
+- React.js, TypeScript
 - Responsive Web Design
 
 **Backend**
