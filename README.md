@@ -5,17 +5,16 @@
 
 ### 🚀 MERN Stack Developer | Aspiring Software Developer
 
-- 💻 **Tech Stack:** MongoDB, Express.js, React.js, Node.js
-- 🌱 **Currently Learning:** TypeScript, Next.js, and modern web development
+- 💻 **Tech Stack:** MongoDB, Express.js, React.js, Node.js, Ai tools
+- 🌱 **Currently Working:** Workspace Project, SwaneLabs online Cosmatic shop and modern web development
 - 🛠️ **Interested In:** Full-Stack Development, REST APIs, and AI-powered applications
-- 🎯 **Goal:** To start my career as a Software Developer and contribute to real-world projects
 - 🤝 **Open To:** Entry-level opportunities, internships, and collaboration on interesting projects
 
 ### 🧰 Tech Stack
 
 **Frontend**
 - HTML5, CSS3, JavaScript
-- React.js, TypeScript
+- React.js
 - Responsive Web Design
 
 **Backend**
